@@ -1,6 +1,6 @@
 # SalmonFinder
 
-See the original spec here: SPEC.md
+See the original spec here: [](SPEC.md)
 
 ## Deployment
 
